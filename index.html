@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Platform Game</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="game-container">
+
+    <!-- =========================
+         HUD
+    ========================== -->
+    <div id="hud">
+      <span>PLAYER</span>
+      <span id="score">000000</span>
+      <span>⭐ <span id="lives">3</span></span>
+      <span>COINS: <span id="coins">0</span></span>
+      <span>WORLD 1-1</span>
+      <span>TIME: <span id="timer">400</span></span>
+    </div>
+
+    <!-- =========================
+         GAME CANVAS
+    ========================== -->
+    <canvas id="gameCanvas" width="800" height="464"></canvas>
+
+    <!-- =========================
+         START / GAME OVER OVERLAY
+    ========================== -->
+    <div id="overlay">
+
+      <h1 id="overlay-title">
+        CUSTOM PLATFORM GAME
+      </h1>
+
+      <p id="overlay-msg">
+        Move: Arrow Keys / WASD<br>
+        Jump: Space / W / ↑<br><br>
+
+        Double Tap Jump or<br>
+        Hold Shift + Jump<br>
+        to activate <b>SUPER JUMP</b>.
+      </p>
+
+      <button id="overlay-btn">
+        START GAME
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Game Logic -->
+  <script src="script.js"></script>
+
+</body>
+</html>
