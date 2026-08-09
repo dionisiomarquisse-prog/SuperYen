@@ -3,7 +3,7 @@ const ctx = canvas.getContext('2d');
 
 // Character image
 const playerImage = new Image();
-playerImage.src = "MARQ.png";
+playerImage.src = "summer.png";
 
 // ── Audio ─────────────────────────────────────────────────────
 const bgMusic = new Audio("background_music.mp3");
