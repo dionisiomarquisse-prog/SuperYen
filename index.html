@@ -1,59 +1,131 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Custom Platform Game</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0,
+                   maximum-scale=1.0, user-scalable=no">
+
+    <title>Custom Platform Game</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <div id="game-container">
+    <div id="game-container">
 
-    <!-- =========================
-         HUD
-    ========================== -->
-    <div id="hud">
-      <span>PLAYER</span>
-      <span id="score">000000</span>
-      <span>⭐ <span id="lives">3</span></span>
-      <span>COINS: <span id="coins">0</span></span>
-      <span>WORLD 1-1</span>
-      <span>TIME: <span id="timer">400</span></span>
+        <!-- =========================
+             HUD
+        ========================== -->
+        <div id="hud">
+
+            <span>PLAYER</span>
+
+            <span id="score">
+                000000
+            </span>
+
+            <span>
+                ⭐ <span id="lives">3</span>
+            </span>
+
+            <span>
+                COINS: <span id="coins">0</span>
+            </span>
+
+            <span>
+                WORLD 1-1
+            </span>
+
+            <span>
+                TIME: <span id="timer">400</span>
+            </span>
+
+        </div>
+
+
+        <!-- =========================
+             GAME CANVAS
+        ========================== -->
+        <canvas
+            id="gameCanvas"
+            width="800"
+            height="464">
+        </canvas>
+
+
+        <!-- =========================
+             START / GAME OVER
+        ========================== -->
+        <div id="overlay">
+
+            <h1 id="overlay-title">
+                CUSTOM PLATFORM GAME
+            </h1>
+
+            <p id="overlay-msg">
+                Move: Arrow Keys / WASD<br>
+                Jump: Space / W / ↑<br><br>
+
+                Double Tap Jump or<br>
+                Hold Shift + Jump<br>
+                to activate <b>SUPER JUMP</b>.
+            </p>
+
+            <button id="overlay-btn">
+                START GAME
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             MOBILE CONTROLS
+        ========================== -->
+        <div id="mobile-controls">
+
+            <div class="movement-buttons">
+
+                <button
+                    id="left-btn"
+                    class="mobile-btn">
+                    ◀
+                </button>
+
+                <button
+                    id="right-btn"
+                    class="mobile-btn">
+                    ▶
+                </button>
+
+            </div>
+
+            <div class="action-buttons">
+
+                <button
+                    id="super-btn"
+                    class="mobile-btn super-btn">
+                    SUPER
+                </button>
+
+                <button
+                    id="jump-btn"
+                    class="mobile-btn jump-btn">
+                    ▲
+                </button>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <!-- =========================
-         GAME CANVAS
-    ========================== -->
-    <canvas id="gameCanvas" width="800" height="464"></canvas>
 
-    <!-- =========================
-         START / GAME OVER OVERLAY
-    ========================== -->
-    <div id="overlay">
-
-      <h1 id="overlay-title">
-        CUSTOM PLATFORM GAME
-      </h1>
-
-      <p id="overlay-msg">
-        Move: Arrow Keys / WASD<br>
-        Jump: Space / W / ↑<br><br>
-
-        Double Tap Jump or<br>
-        Hold Shift + Jump<br>
-        to activate <b>SUPER JUMP</b>.
-      </p>
-
-      <button id="overlay-btn">
-        START GAME
-      </button>
-
-    </div>
-
-  </div>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
+```
