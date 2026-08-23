@@ -1,8 +1,3 @@
-```javascript
-// ============================================================
-// CANVAS
-// ============================================================
-
 const canvas = document.getElementById("gameCanvas");
 const ctx = canvas.getContext("2d");
 
@@ -10,18 +5,10 @@ canvas.width = 800;
 canvas.height = 464;
 
 
-// ============================================================
-// CHARACTER
-// ============================================================
-
 const playerImage = new Image();
 
 playerImage.src = "MARQ.png";
 
-
-// ============================================================
-// AUDIO
-// ============================================================
 
 const bgMusic =
     new Audio("background_music.mp3");
@@ -30,10 +17,6 @@ bgMusic.loop = true;
 bgMusic.volume = 0.4;
 bgMusic.preload = "auto";
 
-
-// ============================================================
-// HUD
-// ============================================================
 
 const scoreEl =
     document.getElementById("score");
@@ -59,11 +42,6 @@ const overlayMsg =
 const overlayBtn =
     document.getElementById("overlay-btn");
 
-
-// ============================================================
-// CONSTANTS
-// ============================================================
-
 const GRAVITY = 0.5;
 
 const TILE = 32;
@@ -75,11 +53,6 @@ const CAM_DEADZONE = 300;
 
 const WORLD_W =
     200 * TILE;
-
-
-// ============================================================
-// COLORS
-// ============================================================
 
 const C = {
 
@@ -130,11 +103,6 @@ const C = {
 
     hill: "#00a800"
 };
-
-
-// ============================================================
-// WORLD
-// ============================================================
 
 const platformDefs = [
 
@@ -316,10 +284,6 @@ const hillDefs = [
 const FLAG_X = 195;
 
 
-// ============================================================
-// GAME STATE
-// ============================================================
-
 let state = "title";
 
 let score = 0;
@@ -345,12 +309,6 @@ let enemies;
 let coins;
 
 let particles;
-
-
-// ============================================================
-// MOBILE / KEYBOARD INPUT
-// ============================================================
-
 const keys = {};
 
 const JUMP_KEYS = [
@@ -366,11 +324,6 @@ let lastJumpTapTime = 0;
 let pendingSuperJump = false;
 
 let superFlash = 0;
-
-
-// ============================================================
-// KEYBOARD CONTROLS
-// ============================================================
 
 window.addEventListener(
     "keydown",
@@ -463,12 +416,6 @@ function isJump() {
         keys["KeyW"]
     );
 }
-
-
-// ============================================================
-// MOBILE TOUCH CONTROLS
-// ============================================================
-
 const leftBtn =
     document.getElementById("left-btn");
 
@@ -481,8 +428,6 @@ const jumpBtn =
 const superBtn =
     document.getElementById("super-btn");
 
-
-// Prevent phone scrolling / zooming
 document.addEventListener(
     "touchmove",
     e => {
@@ -561,9 +506,6 @@ mobileButton(
 );
 
 
-// ============================================================
-// MOBILE JUMP
-// ============================================================
 
 function mobileJump() {
 
